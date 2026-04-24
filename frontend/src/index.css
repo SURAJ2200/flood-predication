@@ -1,0 +1,6 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+.input {
+  @apply w-full px-4 py-3 rounded-lg text-slate-900 placeholder-slate-500 bg-[#FFF9EE] focus:outline-none focus:ring-2 focus:ring-orange-400;
+}
